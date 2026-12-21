@@ -1,0 +1,2 @@
+model,test_count,accuracy,precision_macro,recall_macro,f1_macro
+Logistic Regression,321,0.9314641744548287,0.946078431372549,0.93125,0.9299251473164516
